@@ -1,0 +1,395 @@
+html {
+    scroll-behavior: smooth;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+
+  nav {
+    background: #222;
+    color: white;
+    padding: 15px 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: gold;
+}
+section{
+    padding:40px;
+}
+
+#hero{
+    text-align:center;
+    background:white;
+}
+/* Hero Sction */
+
+#hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:70px 10%;
+    background:linear-gradient(to right,#eef2f3,#d9e4f5);
+
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:50px;
+    color:#222;
+}
+
+.hero-text h3{
+    color:#0d6efd;
+    margin:15px 0;
+}
+
+.hero-text p{
+    font-size:18px;
+    margin-bottom:30px;
+}
+@media (max-width:768px){
+
+#hero{
+
+flex-direction:column-reverse;
+
+text-align:center;
+
+}
+
+.hero-text h1{
+
+font-size:38px;
+
+}
+
+.hero-image img{
+
+width:250px;
+
+height:250px;
+
+margin-bottom:30px;
+
+}
+
+nav{
+
+flex-direction:column;
+
+}
+
+nav ul{
+
+margin-top:15px;
+
+}
+
+}
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:320px;
+    height:320px;
+    object-fit:cover;
+    border-radius:50%;
+    border:8px solid white;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+.btn{
+
+    display:inline-block;
+
+    padding:12px 25px;
+
+    background:#0d6efd;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:6px;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#084298;
+
+    transform:scale(1.05);
+
+}
+/* ---------- Biography ---------- */
+
+#biography{
+
+    padding:80px 10%;
+
+    background:#f8f9fa;
+
+}
+
+.section-title{
+
+    text-align:center;
+
+    font-size:38px;
+
+    color:#222;
+
+    margin-bottom:40px;
+
+}
+
+.bio-card{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.bio-card p{
+
+    font-size:18px;
+
+    text-align:justify;
+
+    margin-bottom:20px;
+
+    line-height:1.9;
+
+}
+/* ---------- Timeline ---------- */
+
+#timeline{
+
+    padding:80px 10%;
+
+    background:#ffffff;
+
+}
+
+.timeline-container{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.timeline-card{
+
+    background:#f8f9fa;
+
+    padding:25px;
+
+    border-left:6px solid #0d6efd;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    transition:0.3s;
+
+}
+
+.timeline-card:hover{
+
+    transform:translateX(10px);
+
+    background:#e9f2ff;
+
+}
+
+.timeline-card h3{
+
+    color:#0d6efd;
+
+    margin-bottom:10px;
+
+    font-size:28px;
+
+}
+
+.timeline-card p{
+
+    font-size:17px;
+
+    line-height:1.6;
+
+}
+
+
+#achievements div{
+    background:white;
+    margin:15px 0;
+    padding:20px;
+    border-radius:8px;
+}
+/* ---------- Achievements ---------- */
+
+#achievements{
+
+    padding:80px 10%;
+
+    background:#f8f9fa;
+
+}
+
+.achievement-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.achievement-card{
+
+    background:white;
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:12px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.achievement-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.achievement-card h1{
+
+    font-size:50px;
+
+}
+
+.achievement-card h3{
+
+    margin:20px 0;
+
+    color:#0d6efd;
+
+}
+
+.achievement-card p{
+
+    line-height:1.7;
+
+}
+#quote
+  /* ---------- Quote ---------- */
+
+#quote{
+
+    padding:100px 10%;
+
+    background:linear-gradient(135deg,#0d6efd,#6c63ff);
+
+    color:white;
+
+    text-align:center;
+
+}
+
+#quote blockquote{
+
+    font-size:32px;
+
+    font-style:italic;
+
+    max-width:900px;
+
+    margin:auto;
+
+    line-height:1.6;
+
+}
+
+#quote p{
+
+    margin-top:20px;
+
+    font-size:18px;
+
+    opacity:0.9;
+
+} 
+
+footer{
+
+    background:#111;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+    font-size:14px;
+
+}
